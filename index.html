@@ -1,8 +1,11 @@
+<!DOCTYPE html>
 <html lang="en-US">
-<link type="text/css" id="dark-mode" rel="stylesheet" href="">
-<style type="text/css" id="dark-mode-custom-style"></style>
 
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dean Schulz</title>
+    <meta name="description" content="Dean Schulz, front end developer. About me, resume, portfolio, social links and references.">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-FRP4M2DF6C"></script>
     <script>
@@ -11,597 +14,393 @@
         gtag('js', new Date());
         gtag('config', 'G-FRP4M2DF6C');
     </script>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Dean Schulz</title>
-    <link rel="stylesheet" href="./css/style.css?v=11">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-    <link rel='icon' href='favicon.ico' type='image/x-icon' />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css?v=12">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 </head>
 
-<body style="position: relative;">
-    <div id="accordion">
-        <div class="card about-me">
-            <div class="card-header">
-                <a class="card-link" data-toggle="collapse" href="#collapseOne">
-                    About Me
+<body>
+    <main id="accordion">
+        <section class="card about-me">
+            <h2 class="card-header" id="collapseOne-heading">
+                <a class="card-link collapsed" data-toggle="collapse" href="#collapseOne" role="button" aria-expanded="false" aria-controls="collapseOne">
+                    <span>About Me</span><span class="fa fa-angle-down card-chevron" aria-hidden="true"></span>
                 </a>
-            </div>
-            <div id="collapseOne" class="panel-collapse collapse" data-parent="#accordion">
+            </h2>
+            <div id="collapseOne" class="collapse" data-parent="#accordion" aria-labelledby="collapseOne-heading">
                 <div class="card-body">
                     <div class="container">
-                        <div class='profile-wrapper'>
-                            <img class='profile-img' src='images/profile-pic.jpeg'>
+                        <div class="profile-wrapper">
+                            <img class="profile-img" src="images/thumbs/profile-pic.webp" alt="Dean Schulz" width="250" height="250" title="Double-click for a surprise">
                         </div>
-                        <span id="typewriter" class="text">My name is Dean Schulz, and I am currently a Front End Developer at <a href=&quot;https://www.americaneagle.com/&quot; target=&quot;_blank&quot;>AmericanEagle.com</a>. I previously worked as a full stack Web Application Developer at <a href=&quot;http://csm.cc&quot; target=&quot;_blank&quot;>Creative Sites Media</a> and am a recent grad at Illinois State with a Bachelors in CS. Past stints: Lab assistant, program debugger, and virtual reality application developer at Illinois State Deparment of Information Technology, Freelance App Developer, and Intern at Redbird Productions(athletic broadcasting). I was a finalist in the 2017 MAD Contest (ISU Statefarm sponsored Application Development contest) and received first in the 2018 MAD Contest. While attending ISU, I was apart of App Development club, Game Developement club, and Christian Students at ISU.
-                        </span>
+                        <p class="text">My name is Dean Schulz, and I am currently a Front End Developer at <a href="https://www.americaneagle.com/" target="_blank" rel="noopener">AmericanEagle.com</a>. I previously worked as a full stack Web Application Developer at <a href="http://csm.cc" target="_blank" rel="noopener">Creative Sites Media</a> and am a recent grad at Illinois State with a Bachelors in CS. Past stints: Lab assistant, program debugger, and virtual reality application developer at Illinois State Deparment of Information Technology, Freelance App Developer, and Intern at Redbird Productions(athletic broadcasting). I was a finalist in the 2017 MAD Contest (ISU Statefarm sponsored Application Development contest) and received first in the 2018 MAD Contest. While attending ISU, I was apart of App Development club, Game Developement club, and Christian Students at ISU.</p>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="card resume">
-            <div class="card-header">
-                <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
-                    Resume
+        </section>
+        <section class="card resume">
+            <h2 class="card-header" id="collapseTwo-heading">
+                <a class="card-link collapsed" data-toggle="collapse" href="#collapseTwo" role="button" aria-expanded="false" aria-controls="collapseTwo">
+                    <span>Resume</span><span class="fa fa-angle-down card-chevron" aria-hidden="true"></span>
                 </a>
-            </div>
-            <div id="collapseTwo" class="panel-collapse collapse" data-parent="#accordion">
+            </h2>
+            <div id="collapseTwo" class="collapse" data-parent="#accordion" aria-labelledby="collapseTwo-heading">
                 <div class="card-body">
                     <div class="container">
-                        <div class='doc-container'><a href="Deans_resume_8-2023.docx" download="Deans_resume"><img src='images/Deans_resume_8-2023_screenshot.png' class='doc-mobile' /></a></div>
-                        <div class='doc-wrap'>
-                            <embed class="document" src="Deans_resume_8-2023.html" />
+                        <div class="doc-container">
+                            <a href="Deans_resume_8-2023.docx" download="Deans_resume" aria-label="Download resume">
+                                <img src="images/thumbs/Deans_resume_8-2023_screenshot.webp" class="doc-mobile" alt="Preview of Dean Schulz's resume" loading="lazy" decoding="async">
+                            </a>
                         </div>
                         <a class="resume-download" href="Deans_resume_8-2023.docx" download="Deans_resume">
-                            <p><span class="fa fa-download"></span> Download resume</p>
+                            <span class="fa fa-download" aria-hidden="true"></span> Download resume
                         </a>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="card portfolio">
-            <div class="card-header">
-                <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
-                    Portfolio
+        </section>
+        <section class="card portfolio">
+            <h2 class="card-header" id="collapseThree-heading">
+                <a class="card-link collapsed" data-toggle="collapse" href="#collapseThree" role="button" aria-expanded="false" aria-controls="collapseThree">
+                    <span>Portfolio</span><span class="fa fa-angle-down card-chevron" aria-hidden="true"></span>
                 </a>
-            </div> 
-            <div id="collapseThree" class="panel-collapse collapse" data-parent="#accordion">
+            </h2>
+            <div id="collapseThree" class="collapse" data-parent="#accordion" aria-labelledby="collapseThree-heading">
                 <div class="card-body">
                     <div class="container">
-                        <h2 style="text-align: center;margin-top: 20px;">Americaneagle.com</h2>
-                        <div style="overflow: auto;padding: 20px 0;">
-                            <div class="project in-progress">
-                                <div class="project-title">
-                                    <p class="heading">Bill Canady</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://billcanady.com/" target="_blank">
-                                        <img class="reveal" src="images/small/bill-canady.png">
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="project in-progress">
-                                <div class="project-title">
-                                    <p class="heading">Fibreglast</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://www.fibreglast.com/" target="_blank">
-                                        <img class="reveal" src="images/small/fibreglast.png">
-                                    </a>
-                                </div>
+                        <h2 class="portfolio-heading">Americaneagle.com</h2>
+                        <div class="project-grid">
+                            <div class="project">
+                                <p class="heading">Bill Canady</p>
+                                <a class="projimg projimg--dark" href="https://billcanady.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/bill-canady.webp" alt="Bill Canady screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Maplewood Meats</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://maplewoodmeats.com/" target="_blank">
-                                        <img class="reveal" src="images/small/maplewood.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Fibreglast</p>
+                                <a class="projimg projimg--dark" href="https://www.fibreglast.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/fibreglast.webp" alt="Fibreglast screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Blaupunkt eBikes</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://blue.bike/" target="_blank">
-                                        <img class="reveal" src="images/small/bp.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Maplewood Meats</p>
+                                <a class="projimg projimg--dark" href="https://maplewoodmeats.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/maplewood.webp" alt="Maplewood Meats screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Millenium Surgical</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://www.surgicalinstruments.com/" target="_blank">
-                                        <img class="reveal" src="images/small/millenium.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Blaupunkt eBikes</p>
+                                <a class="projimg projimg--dark" href="https://blue.bike/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/bp.webp" alt="Blaupunkt eBikes screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Zalatimo Sweets</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://zalatimosweets.com/" target="_blank"><img class="reveal" src="images/small/zalatimo.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Millenium Surgical</p>
+                                <a class="projimg projimg--dark" href="https://www.surgicalinstruments.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/millenium.webp" alt="Millenium Surgical screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Freedom Munitions</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://www.freedommunitions.com/" target="_blank"><img class="reveal" src="images/small/freedom.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Zalatimo Sweets</p>
+                                <a class="projimg projimg--dark" href="https://zalatimosweets.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/zalatimo.webp" alt="Zalatimo Sweets screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Denimcratic</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://denimcratic.com/pages/custom-swag-inquiries" target="_blank"><img class="reveal" src="images/small/denim.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Freedom Munitions</p>
+                                <a class="projimg projimg--dark" href="https://www.freedommunitions.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/freedom.webp" alt="Freedom Munitions screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Red Apple Fireworks</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="/" target="_blank"><img class="reveal" src="images/small/redapple.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Denimcratic</p>
+                                <a class="projimg projimg--dark" href="https://denimcratic.com/pages/custom-swag-inquiries" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/denim.webp" alt="Denimcratic screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">American Swiss Foundation</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="/" target="_blank"><img class="reveal" src="images/small/amswiss.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Red Apple Fireworks</p>
+                                <a class="projimg" href="/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/redapple.webp" alt="Red Apple Fireworks screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Garon</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://www.garonproducts.com/" target="_blank"><img class="reveal" src="images/small/garon.png">
-                                    </a>
-                                </div>
+                                <p class="heading">American Swiss Foundation</p>
+                                <a class="projimg" href="/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/amswiss.webp" alt="American Swiss Foundation screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Handprint</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="/" target="_blank"><img class="reveal" src="images/small/handprint.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Garon</p>
+                                <a class="projimg" href="https://www.garonproducts.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/garon.webp" alt="Garon screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">DUROGreen</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="/" target="_blank"><img class="reveal" src="images/small/tangent2.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Handprint</p>
+                                <a class="projimg" href="/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/handprint.webp" alt="Handprint screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">DMG Mori</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://shop-us.dmgmori.com/" disabled target="_blank"><img class="reveal" src="images/small/dmg.png">
-                                    </a>
-                                </div>
+                                <p class="heading">DUROGreen</p>
+                                <a class="projimg" href="/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/tangent2.webp" alt="DUROGreen screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Coffee Masters</p>
-                                </div>
-                                <div class="projimg" style='background: darkgreen;'>
-                                    <div class="projHover"></div>
-                                    <a href="https://www.coffeemasters.com/" target="_blank"><img class="reveal" src="images/small/coffee.png">
-                                    </a>
-                                </div>
+                                <p class="heading">DMG Mori</p>
+                                <a class="projimg projimg--dark" href="https://shop-us.dmgmori.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/dmg.webp" alt="DMG Mori screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Sunreed</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://www.sunreed.com/" target="_blank"><img class="reveal" src="images/small/sunreed.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Coffee Masters</p>
+                                <a class="projimg projimg--dark" href="https://www.coffeemasters.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/coffee.webp" alt="Coffee Masters screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Watco</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://www.watcofloors.com/" target="_blank"><img class="reveal" src="images/small/watco.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Sunreed</p>
+                                <a class="projimg" href="https://www.sunreed.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/sunreed.webp" alt="Sunreed screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Sabre</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://www.sabrered.com/" target="_blank"><img class="reveal" src="images/small/sabre.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Watco</p>
+                                <a class="projimg" href="https://www.watcofloors.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/watco.webp" alt="Watco screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Packit Gourmet</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://www.packitgourmet.com/" target="_blank"><img class="reveal" src="images/small/packit-sm.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Sabre</p>
+                                <a class="projimg" href="https://www.sabrered.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/sabre.webp" alt="Sabre screenshot" loading="lazy" decoding="async">
+                                </a>
+                            </div>
+                            <div class="project">
+                                <p class="heading">Packit Gourmet</p>
+                                <a class="projimg" href="https://www.packitgourmet.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/packit-sm.webp" alt="Packit Gourmet screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                         </div>
-                        <h2 style="text-align: center;margin-top: 20px;">Personal</h2>
-                        <div style="overflow: auto;padding: 20px 0;">
+                        <h2 class="portfolio-heading">Personal</h2>
+                        <div class="project-grid">
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">GrowWithYuuka</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://gwyuuka.com/" target="_blank">
-                                        <img class="reveal" src="images/small/gwyuuka.png" />
-                                    </a>
-                                </div>
+                                <p class="heading">GrowWithYuuka</p>
+                                <a class="projimg" href="https://gwyuuka.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/gwyuuka.webp" alt="GrowWithYuuka screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">EZBar(react native) <a target="_blank" href="https://apps.apple.com/us/app/ezbar/id1661654745">ios</a>/<a target="_blank" href="https://play.google.com/store/apps/details?id=com.schulzdean4.EZBar">android</a></p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://apps.apple.com/us/app/ezbar/id1661654745" target="_blank">
-                                        <img class="reveal" src="images/small/ezbar.png" />
-                                    </a>
-                                </div>
+                                <p class="heading">EZBar(react native) <a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/ezbar/id1661654745">ios</a>/<a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.schulzdean4.EZBar">android</a></p>
+                                <a class="projimg" href="https://apps.apple.com/us/app/ezbar/id1661654745" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/ezbar.webp" alt="EZBar(react native) ios/android screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Github</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="https://github.com/Dpschu2?tab=repositories" target="_blank"><img class="reveal" src="images/small/github.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Github</p>
+                                <a class="projimg" href="https://github.com/Dpschu2?tab=repositories" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/github.webp" alt="Github screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">BrainBet</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="https://www.youtube.com/watch?v=t7C3LselDP4&list=FLHlAJp2KoM4vTdMVyjLp7Ng&index=12" target="_blank"><img class="reveal" src="images/small/cover.jpg">
-                                    </a>
-                                </div>
+                                <p class="heading">BrainBet</p>
+                                <a class="projimg" href="https://www.youtube.com/watch?v=t7C3LselDP4&amp;list=FLHlAJp2KoM4vTdMVyjLp7Ng&amp;index=12" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/cover.webp" alt="BrainBet screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Class Time</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="https://www.youtube.com/watch?v=30NLmjaCLn0" target="_blank"><img class="reveal" src="images/small/cover2.jpg">
-                                    </a>
-                                </div>
+                                <p class="heading">Class Time</p>
+                                <a class="projimg" href="https://www.youtube.com/watch?v=30NLmjaCLn0" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/cover2.webp" alt="Class Time screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Wordle</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="http://schulzdean.com/Wordle" target="_blank"><img style='max-height: 170px;object-fit: cover;' class="reveal" src="images/small/wordle.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Wordle</p>
+                                <a class="projimg" href="http://schulzdean.com/Wordle" target="_blank" rel="noopener">
+                                    <img class="projimg--short" src="images/thumbs/wordle.webp" alt="Wordle screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">schulzdean.com</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="http://schulzdean.com/" target="_blank"><img style='max-height: 170px;object-fit: cover;' class="reveal" src="images/small/frontSite.png">
-                                    </a>
-                                </div>
+                                <p class="heading">schulzdean.com</p>
+                                <a class="projimg" href="http://schulzdean.com/" target="_blank" rel="noopener">
+                                    <img class="projimg--short" src="images/thumbs/frontSite.webp" alt="schulzdean.com screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">deanpschulz.com</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="http://deanpschulz.com/" target="_blank"><img style='max-height: 170px;object-fit: cover;' class="reveal" src="images/small/matrix-bg.png">
-                                    </a>
-                                </div>
+                                <p class="heading">deanpschulz.com</p>
+                                <a class="projimg" href="http://deanpschulz.com/" target="_blank" rel="noopener">
+                                    <img class="projimg--short" src="images/thumbs/matrix-bg.webp" alt="deanpschulz.com screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Friend's Personal Resume Site</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="http://jianpaolo.com" target="_blank"><img class="reveal" src="images/small/jian.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Friend's Personal Resume Site</p>
+                                <a class="projimg" href="http://jianpaolo.com" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/jian.webp" alt="Friend&#x27;s Personal Resume Site screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                         </div>
-                        <h2 style="text-align: center;">Creative Sites Media</h2>
-                        <div style="overflow: auto;padding: 20px 0;">
-
+                        <h2 class="portfolio-heading">Creative Sites Media</h2>
+                        <div class="project-grid">
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">VectorVision(front end)</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://deanpschulz.com" target="_blank"><img class="reveal" src="images/small/vector.png">
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">God's Greater Grace(redesign)</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://godsgreatergrace.com/" target="_blank"><img class="reveal" src="images/small/ggg.png">
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Creative Sites Media(redesign)</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="https://csm.cc" target="_blank"><img class="reveal" src="images/small/csm.png">
-                                    </a>
-                                </div>
+                                <p class="heading">VectorVision(front end)</p>
+                                <a class="projimg" href="https://deanpschulz.com" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/vector.webp" alt="VectorVision(front end) screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Lake of the Ozarks</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://ozarks.mcdemo.biz" target="_blank"><img class="reveal" src="images/small/ozarks.png">
-                                    </a>
-                                </div>
+                                <p class="heading">God's Greater Grace(redesign)</p>
+                                <a class="projimg" href="https://godsgreatergrace.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/ggg.webp" alt="God&#x27;s Greater Grace(redesign) screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Culbertson Memorial Hospital</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://cmhospital.com" target="_blank"><img class="reveal" src="images/small/culbertson.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Creative Sites Media(redesign)</p>
+                                <a class="projimg" href="https://csm.cc" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/csm.webp" alt="Creative Sites Media(redesign) screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Advanced Agrilytics</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://aa.csm.cc" target="_blank"><img class="reveal" src="images/small/advancedagrilytics.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Lake of the Ozarks</p>
+                                <a class="projimg" href="http://ozarks.mcdemo.biz" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/ozarks.webp" alt="Lake of the Ozarks screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Ag Ingenuity</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://ai.csm.cc" target="_blank"><img class="reveal" src="images/small/agingenuity.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Culbertson Memorial Hospital</p>
+                                <a class="projimg" href="http://cmhospital.com" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/culbertson.webp" alt="Culbertson Memorial Hospital screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Precision Products redesign(front end)</p>
-                                </div>
-                                <div class="projimg">
-                                    <div class="projHover"></div>
-                                    <a href="https://csm.cc/precision-planting-cloud" target="_blank"><img class="reveal" src="images/small/pp.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Advanced Agrilytics</p>
+                                <a class="projimg" href="http://aa.csm.cc" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/advancedagrilytics.webp" alt="Advanced Agrilytics screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">PDC AREA</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://pdc.mcdemo.biz" target="_blank"><img class="reveal" src="images/small/pdcarea.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Ag Ingenuity</p>
+                                <a class="projimg" href="http://ai.csm.cc" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/agingenuity.webp" alt="Ag Ingenuity screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Galesburg CVB</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="https://experiencegalesburg.com/" target="_blank"><img class="reveal" src="images/small/galesburg.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Precision Products redesign(front end)</p>
+                                <a class="projimg" href="https://csm.cc/precision-planting-cloud" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/pp.webp" alt="Precision Products redesign(front end) screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Champaign CVB</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://visitchampaigncounty.org/" target="_blank"><img class="reveal" src="images/small/visitchampaign.png">
-                                    </a>
-                                </div>
+                                <p class="heading">PDC AREA</p>
+                                <a class="projimg" href="http://pdc.mcdemo.biz" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/pdcarea.webp" alt="PDC AREA screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Black Dirt Music</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://blackdirtmusic.com" target="_blank"><img class="reveal" src="images/small/black-dirt.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Galesburg CVB</p>
+                                <a class="projimg" href="https://experiencegalesburg.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/galesburg.webp" alt="Galesburg CVB screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Panaloha</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://panaloha.com/" target="_blank"><img class="reveal" src="images/small/panaloha.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Champaign CVB</p>
+                                <a class="projimg" href="http://visitchampaigncounty.org/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/visitchampaign.webp" alt="Champaign CVB screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">DocketCat</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="https://www.docketcat.com/" target="_blank"><img class="reveal" src="images/small/docket.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Black Dirt Music</p>
+                                <a class="projimg" href="http://blackdirtmusic.com" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/black-dirt.webp" alt="Black Dirt Music screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Hometown Title, Inc.</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="https://hometowntitleinc.com/" target="_blank"><img class="reveal" src="images/small/hometown.png">
-                                    </a>
-                                </div>
+                                <p class="heading">Panaloha</p>
+                                <a class="projimg" href="http://panaloha.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/panaloha.webp" alt="Panaloha screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
                             <div class="project">
-                                <div class="project-title">
-                                    <p class="heading">Transitions Hospice</p>
-                                </div>
-                                <div class="projimg">
-                                    <a href="http://demo.csm.cc/" target="_blank"><img class="reveal" src="images/small/transition.png">
-                                    </a>
-                                </div>
+                                <p class="heading">DocketCat</p>
+                                <a class="projimg" href="https://www.docketcat.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/docket.webp" alt="DocketCat screenshot" loading="lazy" decoding="async">
+                                </a>
                             </div>
-
+                            <div class="project">
+                                <p class="heading">Hometown Title, Inc.</p>
+                                <a class="projimg" href="https://hometowntitleinc.com/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/hometown.webp" alt="Hometown Title, Inc. screenshot" loading="lazy" decoding="async">
+                                </a>
+                            </div>
+                            <div class="project">
+                                <p class="heading">Transitions Hospice</p>
+                                <a class="projimg" href="http://demo.csm.cc/" target="_blank" rel="noopener">
+                                    <img src="images/thumbs/transition.webp" alt="Transitions Hospice screenshot" loading="lazy" decoding="async">
+                                </a>
+                            </div>
                         </div>
-
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="card contact">
-            <div class="card-header">
-                <a class="collapsed card-link" data-toggle="collapse" href="#collapseFour">
-                    Social
+        </section>
+        <section class="card contact">
+            <h2 class="card-header" id="collapseFour-heading">
+                <a class="card-link collapsed" data-toggle="collapse" href="#collapseFour" role="button" aria-expanded="false" aria-controls="collapseFour">
+                    <span>Social</span><span class="fa fa-angle-down card-chevron" aria-hidden="true"></span>
                 </a>
-            </div>
-            <div id="collapseFour" class="panel-collapse collapse" data-parent="#accordion">
+            </h2>
+            <div id="collapseFour" class="collapse" data-parent="#accordion" aria-labelledby="collapseFour-heading">
                 <div class="card-body">
                     <div class="contact-wrap">
-                        <a href='mailto:schulzdean4@gmail.com' target='blank'><span class="fa fa-envelope"></span></a>
-                        <a href='https://www.facebook.com/deanschulz4' target='blank'><span class="fa fa-facebook"></span></a>
-                        <a href='https://www.instagram.com/deans4/' target='blank'><span class="fa fa-instagram"></span></a>
-                        <a href='https://www.linkedin.com/in/dean-schulz/' target='blank'><span class="fa fa-linkedin"></span></a>
-                        <a href='https://github.com/Dpschu2' target='blank'><span class="fa fa-github"></span></a>
+                        <a class="social-link" href="mailto:schulzdean4@gmail.com" target="_blank" rel="noopener" aria-label="Email"><span class="fa fa-envelope" aria-hidden="true"></span></a>
+                        <a class="social-link" href="https://www.facebook.com/deanschulz4" target="_blank" rel="noopener" aria-label="Facebook"><span class="fa fa-facebook" aria-hidden="true"></span></a>
+                        <a class="social-link" href="https://www.instagram.com/deans4/" target="_blank" rel="noopener" aria-label="Instagram"><span class="fa fa-instagram" aria-hidden="true"></span></a>
+                        <a class="social-link" href="https://www.linkedin.com/in/dean-schulz/" target="_blank" rel="noopener" aria-label="LinkedIn"><span class="fa fa-linkedin" aria-hidden="true"></span></a>
+                        <a class="social-link" href="https://github.com/Dpschu2" target="_blank" rel="noopener" aria-label="GitHub"><span class="fa fa-github" aria-hidden="true"></span></a>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="card refs">
-            <div class="card-header">
-                <a class="collapsed card-link" data-toggle="collapse" href="#collapseFive">
-                    References
+        </section>
+        <section class="card refs">
+            <h2 class="card-header" id="collapseFive-heading">
+                <a class="card-link collapsed" data-toggle="collapse" href="#collapseFive" role="button" aria-expanded="false" aria-controls="collapseFive">
+                    <span>References</span><span class="fa fa-angle-down card-chevron" aria-hidden="true"></span>
                 </a>
-            </div>
-            <div id="collapseFive" class="panel-collapse collapse" data-parent="#accordion">
-                <div class="card-body" style="padding: 50px 0;">
-                    <div class="contact-wrap" style="height: unset;">
-                        <div class="table-flex">
-                            <div class="table-container refs-container">
-                                <table class="table1">
-                                    <tr class="tbl-header">
-                                        <td class="highlight">Name</td>
-                                        <td class="highlight">Relation</td>
-                                        <td class="highlight">Contact</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Andrew Johnson</td>
-                                        <td>Colleague during time at Illinois State</td>
-                                        <td>(630) 639-7776</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Abe Ramseyer</td>
-                                        <td>Ex-coworker at Creative Sites Media</td>
-                                        <td>(309) 265-7866</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Matthew Krause</td>
-                                        <td>Friend/Personal</td>
-                                        <td>(847) 305-6977</td>
-                                    </tr>
-                                </table>
-                            </div>
-                        </div>
+            </h2>
+            <div id="collapseFive" class="collapse" data-parent="#accordion" aria-labelledby="collapseFive-heading">
+                <div class="card-body refs-body">
+                    <div class="table-container">
+                        <table class="refs-table">
+                            <thead>
+                                <tr><th scope="col">Name</th><th scope="col">Relation</th><th scope="col">Contact</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Andrew Johnson</td><td>Colleague during time at Illinois State</td><td>(630) 639-7776</td></tr>
+                                <tr><td>Abe Ramseyer</td><td>Ex-coworker at Creative Sites Media</td><td>(309) 265-7866</td></tr>
+                                <tr><td>Matthew Krause</td><td>Friend/Personal</td><td>(847) 305-6977</td></tr>
+                            </tbody>
+                        </table>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <div class="center-item">
-        <p>View my other site <a href="http://deanpschulz.com/" target="_blank">here</a></p>
-    </div>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-    <script src="js/global.js?v=13"></script>
+        </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer">
+        <p>&copy; 2026 Dean Schulz. View my other site <a href="https://deanpschulz.com/" target="_blank" rel="noopener">here</a></p>
+    </footer>
+    <button type="button" class="footer-toggle" aria-expanded="false" aria-controls="site-footer">
+        Footer <span class="fa fa-angle-up footer-toggle-icon" aria-hidden="true"></span>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+    <script src="js/global.js?v=14"></script>
 </body>
 
 </html>
