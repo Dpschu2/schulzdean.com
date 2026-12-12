@@ -148,8 +148,8 @@ p {
     padding: 2.25rem;
 }
 
-/* Content rises in as a section opens */
-.collapse.show .card-body > * {
+/* Content rises in as a section opens (class set in js/global.js) */
+.is-revealed .card-body > * {
     animation: rise-in .6s var(--ease) both;
 }
 

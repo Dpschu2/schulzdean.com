@@ -9,7 +9,16 @@
         });
     }
 
-    // Collapsible footer
+    // Section content animation: flag a panel as soon as it starts opening so the
+    // animation runs once, instead of restarting when Bootstrap swaps classes.
+    if (window.jQuery) {
+        window.jQuery('#accordion')
+            .on('show.bs.collapse', function (e) { e.target.classList.add('is-revealed'); })
+            .on('hidden.bs.collapse', function (e) { e.target.classList.remove('is-revealed'); });
+    }
+
+    // Collapsible footer (placed right after its toggle in the DOM so Tab
+    // moves from the button straight to the footer link)
     var footer = document.getElementById('site-footer');
     var toggle = document.querySelector('.footer-toggle');
     if (!footer || !toggle) return;
