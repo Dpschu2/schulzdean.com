@@ -305,6 +305,10 @@ p {
     max-height: 170px;
 }
 
+.projimg img.projimg--top {
+    object-position: top;
+}
+
 /* Tinted overlay with an icon on hover */
 .projimg::after {
     content: "\f08e";
